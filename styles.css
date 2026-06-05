@@ -54,5 +54,9 @@ main{display:flex;flex-direction:column;gap:16px}
 
 .chip.copied{background:#edfff0 !important;border-color:#a8e6b0 !important}
 
+.group-dols    h2{color:#00407a;border-color:#cce0f5}
+.chip-dols        {background:#e8f4ff;border-color:#90c4f0;color:#00407a}
+.chip-dols:hover  {background:#d0eaff;border-color:#4a90d9}
+
 .bracket{color:#999;font-weight:normal}
 .note{display:block;font-family:Arial,sans-serif;font-size:10px;font-weight:normal;color:#888;margin-top:2px;white-space:nowrap}

@@ -44,10 +44,16 @@ const LABELS = [
       { label: "FATHER",             note: "" },
       { label: "DAUGHTER",           note: "" },
       { label: "SON",                note: "" },
+      { label: "DAUGHTER_IN_LAW",    note: "" },
+      { label: "SON_IN_LAW",         note: "" },
+      { label: "STEP_SON",           note: "" },
+      { label: "STEP_DAUGHTER",      note: "" },
       { label: "SIBLING",            note: "" },
       { label: "SISTER",             note: "" },
       { label: "BROTHER",            note: "" },
       { label: "SPOUSE",             note: "Married partner" },
+      { label: "WIFE",               note: "" },
+      { label: "HUSBAND",            note: "" },
       { label: "PARTNER",            note: "Unmarried partner" },
       { label: "GRANDMOTHER",        note: "" },
       { label: "GRANDFATHER",        note: "" },
@@ -56,6 +62,8 @@ const LABELS = [
       { label: "UNCLE",              note: "" },
       { label: "CARER",              note: "Informal / family carer" },
       { label: "FAMILY_MEMBER",      note: "Generic family reference" },
+      { label: "NEXT_OF_KIN",        note: "" },
+      { label: "LPA_HOLDER",         note: "Donee of Lasting Power of Attorney" },
       { label: "PROTECTIVE_FACTOR",  note: "Person identified as supportive" },
       { label: "THIRD_PARTY",        note: "Other named individual" },
     ]
@@ -71,10 +79,13 @@ const LABELS = [
       { label: "PSYCHIATRIST",       note: "" },
       { label: "PSYCHOLOGIST",       note: "" },
       { label: "NURSE",              note: "" },
+      { label: "NAMED_NURSE",        note: "Specific named nurse" },
       { label: "DISTRICT_NURSE",     note: "" },
       { label: "HEALTH_VISITOR",     note: "" },
       { label: "PARAMEDIC",          note: "" },
       { label: "DOCTOR",             note: "Generic doctor reference" },
+      { label: "SECTION_12_DOCTOR",  note: "Approved s12 doctor (DoLS/MHA)" },
+      { label: "CARE_COORDINATOR",   note: "" },
     ]
   },
   {
@@ -94,6 +105,8 @@ const LABELS = [
       { label: "POLICE_OFFICER",          note: "" },
       { label: "SOLICITOR",               note: "" },
       { label: "ADVOCATE",               note: "" },
+      { label: "BIA",                     note: "Best Interests Assessor (DoLS)" },
+      { label: "IMCA",                    note: "Independent Mental Capacity Advocate" },
     ]
   },
   {
@@ -117,6 +130,24 @@ const LABELS = [
     ]
   },
   {
+    section: "DoLS / MCA",
+    colour: "dols",
+    items: [
+      { label: "RELEVANT_PERSON",     note: "Person subject to DoLS" },
+      { label: "BIA",                 note: "Best Interests Assessor" },
+      { label: "SECTION_12_DOCTOR",   note: "Approved doctor for s12 assessment" },
+      { label: "SUPERVISORY_BODY",    note: "Commissioning local authority" },
+      { label: "MANAGING_AUTHORITY",  note: "Care home or hospital" },
+      { label: "REPRESENTATIVE",      note: "DoLS appointed representative" },
+      { label: "IMCA",                note: "Independent Mental Capacity Advocate" },
+      { label: "DONEE",               note: "Donee of LPA" },
+      { label: "DEPUTY",              note: "Court of Protection deputy" },
+      { label: "CASE_REFERENCE",      note: "DoLS case / form reference number" },
+      { label: "AUTHORISATION_DATE",  note: "" },
+      { label: "EXPIRY_DATE",         note: "Authorisation expiry date" },
+    ]
+  },
+  {
     section: "Dates",
     colour: "date",
     items: [
@@ -137,6 +168,14 @@ const LABELS = [
     items: [
       { label: "NHS_NUMBER",          note: "" },
       { label: "NI_NUMBER",           note: "National Insurance number" },
+      { label: "CASE_REFERENCE",      note: "Case ID / reference number" },
+      { label: "ADDRESS_1",           note: "Primary address" },
+      { label: "ADDRESS_2",           note: "Secondary address" },
+      { label: "ADDRESS_3",           note: "Third address" },
+      { label: "CLIENT_ADDRESS",      note: "" },
+      { label: "SON_ADDRESS",         note: "" },
+      { label: "DAUGHTER_ADDRESS",    note: "" },
+      { label: "FAMILY_ADDRESS",      note: "" },
       { label: "CASE_REFERENCE",      note: "" },
       { label: "PHONE_NUMBER",        note: "" },
       { label: "EMAIL_ADDRESS",       note: "" },
