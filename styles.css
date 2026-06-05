@@ -1,0 +1,58 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f6fb;color:#222;padding:20px 24px;max-width:1200px;margin:0 auto}
+
+header{background:white;border:1px solid #dde2f0;border-radius:10px;padding:18px 20px;margin-bottom:20px}
+header h1{font-size:22px;margin-bottom:6px}
+header p{font-size:13px;color:#555;margin-bottom:12px}
+
+.searchRow{display:flex;align-items:center;gap:12px}
+#search{
+  width:320px;padding:8px 12px;font-size:14px;
+  border:1px solid #bbb;border-radius:6px;
+  font-family:Arial,sans-serif
+}
+#search:focus{outline:none;border-color:#1a56db}
+
+.copyConfirm{
+  font-size:13px;font-weight:bold;color:#1e7e34;
+  transition:opacity .4s;opacity:0
+}
+
+main{display:flex;flex-direction:column;gap:16px}
+
+.group{background:white;border:1px solid #dde2f0;border-radius:10px;padding:14px 16px}
+.group h2{font-size:13px;font-weight:bold;text-transform:uppercase;letter-spacing:.05em;margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid #eee}
+
+.group-person  h2{color:#7b1a1a;border-color:#fce8e6}
+.group-professional h2{color:#0d47a1;border-color:#e3f2fd}
+.group-org     h2{color:#1a5c2a;border-color:#e6f4ea}
+.group-date    h2{color:#7a4000;border-color:#fff3e0}
+.group-id      h2{color:#4a1a7a;border-color:#f3e8fd}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+
+.chip{
+  display:inline-flex;flex-direction:column;align-items:flex-start;
+  border:1px solid #ccc;border-radius:8px;
+  padding:6px 10px;cursor:pointer;background:#fafafa;
+  font-size:13px;font-weight:bold;font-family:Consolas,monospace;
+  transition:all .15s;text-align:left;line-height:1.3
+}
+.chip:hover{transform:translateY(-1px);box-shadow:0 2px 6px rgba(0,0,0,.12)}
+.chip.copied{transform:scale(.96)}
+
+.chip-person      {background:#fff5f5;border-color:#f5c6c6;color:#7b1a1a}
+.chip-person:hover{background:#fce8e6;border-color:#e57373}
+.chip-professional{background:#f0f6ff;border-color:#b3d1f7;color:#0d47a1}
+.chip-professional:hover{background:#ddeeff;border-color:#4a90d9}
+.chip-org         {background:#f0fff4;border-color:#b2dfbd;color:#1a5c2a}
+.chip-org:hover   {background:#e6f4ea;border-color:#4caf50}
+.chip-date        {background:#fffaf0;border-color:#f5d9a0;color:#7a4000}
+.chip-date:hover  {background:#fff3e0;border-color:#ffb74d}
+.chip-id          {background:#faf0ff;border-color:#dab2f7;color:#4a1a7a}
+.chip-id:hover    {background:#f3e8fd;border-color:#9c27b0}
+
+.chip.copied{background:#edfff0 !important;border-color:#a8e6b0 !important}
+
+.bracket{color:#999;font-weight:normal}
+.note{display:block;font-family:Arial,sans-serif;font-size:10px;font-weight:normal;color:#888;margin-top:2px;white-space:nowrap}
